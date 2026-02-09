@@ -1,25 +1,20 @@
 [
   {
     "ContainingType": "UploadProgressAPI.Controllers.MainController",
-    "Method": "GetData",
-    "RelativePath": "api/Main/getData",
+    "Method": "GetGitHubData",
+    "RelativePath": "github/today",
     "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "UploadProgressAPI.Controllers.MainController",
-    "Method": "Upload",
-    "RelativePath": "api/Main/upload",
-    "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "file",
-        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "Name": "userName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "token",
+        "Type": "System.String",
         "IsRequired": false
       }
     ],

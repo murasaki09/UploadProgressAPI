@@ -2,5 +2,6 @@
 {
     public interface IGetTodayResult
     {
+        public Task GetTodayProcessResultAsync(string userName, string token);
     }
 }

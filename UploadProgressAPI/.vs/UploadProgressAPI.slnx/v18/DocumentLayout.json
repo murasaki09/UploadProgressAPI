@@ -3,36 +3,56 @@
   "WorkspaceRootPath": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\controllers\\maincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\controllers\\maincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\models\\igettodayresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\models\\igettodayresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\controllers\\maincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\controllers\\maincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\models\\igettodayresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\models\\igettodayresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\models\\getgithubtodaydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\models\\getgithubtodaydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\models\\getonenotetodaydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\models\\getonenotetodaydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\models\\getonenotetodaydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\models\\getonenotetodaydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\models\\sendqiitatodaydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\models\\sendqiitatodaydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\models\\isendtodayresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\models\\isendtodayresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A134B98B-1581-4A88-9A73-6CE4CBC24DD7}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\models\\sendqiitatodaydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\models\\sendqiitatodaydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|c:\\users\\kanat\\onedrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\uploadprogressapi\\uploadprogressapi\\uploadprogressapi\\models\\isendtodayresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{480E3E54-0DCD-5736-72B5-408FA752B4FA}|UploadProgressAPI\\UploadProgressAPI.csproj|solutionrelative:uploadprogressapi\\models\\isendtodayresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,50 +62,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Program.cs",
               "RelativeDocumentMoniker": "UploadProgressAPI\\Program.cs",
               "ToolTip": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Program.cs",
               "RelativeToolTip": "UploadProgressAPI\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAmwCUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-08T14:34:35.037Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainController.cs",
-              "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Controllers\\MainController.cs",
-              "RelativeDocumentMoniker": "UploadProgressAPI\\Controllers\\MainController.cs",
-              "ToolTip": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Controllers\\MainController.cs",
-              "RelativeToolTip": "UploadProgressAPI\\Controllers\\MainController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T14:03:52.189Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IGetTodayResult.cs",
-              "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\IGetTodayResult.cs",
-              "RelativeDocumentMoniker": "UploadProgressAPI\\Models\\IGetTodayResult.cs",
-              "ToolTip": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\IGetTodayResult.cs",
-              "RelativeToolTip": "UploadProgressAPI\\Models\\IGetTodayResult.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T14:04:40.003Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "GetOneNoteTodayData.cs",
               "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\GetOneNoteTodayData.cs",
               "RelativeDocumentMoniker": "UploadProgressAPI\\Models\\GetOneNoteTodayData.cs",
@@ -98,7 +92,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "UploadProgressAPI\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "UploadProgressAPI\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:03:48.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetGitHubTodayData.cs",
+              "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\GetGitHubTodayData.cs",
+              "RelativeDocumentMoniker": "UploadProgressAPI\\Models\\GetGitHubTodayData.cs",
+              "ToolTip": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\GetGitHubTodayData.cs",
+              "RelativeToolTip": "UploadProgressAPI\\Models\\GetGitHubTodayData.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAgwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:59:07.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IGetTodayResult.cs",
+              "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\IGetTodayResult.cs",
+              "RelativeDocumentMoniker": "UploadProgressAPI\\Models\\IGetTodayResult.cs",
+              "ToolTip": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\IGetTodayResult.cs",
+              "RelativeToolTip": "UploadProgressAPI\\Models\\IGetTodayResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:04:40.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainController.cs",
+              "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Controllers\\MainController.cs",
+              "RelativeDocumentMoniker": "UploadProgressAPI\\Controllers\\MainController.cs",
+              "ToolTip": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Controllers\\MainController.cs",
+              "RelativeToolTip": "UploadProgressAPI\\Controllers\\MainController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:03:52.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "UploadProgressAPI\\Views\\_ViewImports.cshtml",
@@ -111,20 +157,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ISendTodayResult.cs",
-              "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\ISendTodayResult.cs",
-              "RelativeDocumentMoniker": "UploadProgressAPI\\Models\\ISendTodayResult.cs",
-              "ToolTip": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\ISendTodayResult.cs",
-              "RelativeToolTip": "UploadProgressAPI\\Models\\ISendTodayResult.cs",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "UploadProgressAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\appsettings.json",
+              "RelativeToolTip": "UploadProgressAPI\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T14:05:36.683Z",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-09T14:23:40.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "UploadProgressAPI\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "UploadProgressAPI\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T14:23:42.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "UploadProgressAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "UploadProgressAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-09T14:23:56.396Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "UploadProgressAPI\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\appsettings.Development.json",
+              "RelativeToolTip": "UploadProgressAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-09T14:23:38.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "SendQiitaTodayData.cs",
               "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\SendQiitaTodayData.cs",
               "RelativeDocumentMoniker": "UploadProgressAPI\\Models\\SendQiitaTodayData.cs",
@@ -137,16 +222,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ErrorViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\ErrorViewModel.cs",
-              "RelativeDocumentMoniker": "UploadProgressAPI\\Models\\ErrorViewModel.cs",
-              "ToolTip": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\ErrorViewModel.cs",
-              "RelativeToolTip": "UploadProgressAPI\\Models\\ErrorViewModel.cs",
+              "DocumentIndex": 12,
+              "Title": "ISendTodayResult.cs",
+              "DocumentMoniker": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\ISendTodayResult.cs",
+              "RelativeDocumentMoniker": "UploadProgressAPI\\Models\\ISendTodayResult.cs",
+              "ToolTip": "C:\\Users\\kanat\\OneDrive\\\u30C7\u30B9\u30AF\u30C8\u30C3\u30D7\\UploadProgressAPI\\UploadProgressAPI\\UploadProgressAPI\\Models\\ISendTodayResult.cs",
+              "RelativeToolTip": "UploadProgressAPI\\Models\\ISendTodayResult.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T14:03:48.261Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T14:05:36.683Z"
             }
           ]
         }

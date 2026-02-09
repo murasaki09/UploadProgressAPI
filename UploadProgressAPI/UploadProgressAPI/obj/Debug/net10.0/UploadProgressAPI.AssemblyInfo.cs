@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UploadProgressAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+186934649a6a7da7ac28213d22c79cc3ac923da9")]
 [assembly: System.Reflection.AssemblyProductAttribute("UploadProgressAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UploadProgressAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

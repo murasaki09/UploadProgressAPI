@@ -4,20 +4,19 @@ using UploadProgressAPI.Models;
 
 namespace UploadProgressAPI.Controllers
 {
-    [ApiController]
-    [Route("api/[controller]")]
     public class MainController : ControllerBase
     {
-        [HttpGet("getData")]
-        public IActionResult GetData()
+        private readonly IGetTodayResult gitHub;
+        public MainController(IGetTodayResult _gitHub)
         {
-            return Ok("Success Upload");
+            gitHub = _gitHub;
         }
 
-        [HttpPost("upload")]
-        public IActionResult Upload(IFormFile file)
+        [HttpGet("github/today")]
+        public async Task<IActionResult> GetGitHubData([FromQuery] string userName, [FromQuery] string token)
         {
-            return Ok("Success Upload");
+            await gitHub.GetTodayProcessResultAsync(userName, token);
+            return Ok();
         }
     }
 }

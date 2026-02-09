@@ -1,8 +1,12 @@
+using UploadProgressAPI.Models;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 builder.Services.AddSwaggerGen();
+
+builder.Services.AddScoped<IGetTodayResult, GetGitHubTodayData>();
 
 var app = builder.Build();
 
